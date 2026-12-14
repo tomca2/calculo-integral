@@ -1,5 +1,8 @@
 project:
   type: website
+  resources: 
+    - supabase.js
+    - acceso.js
 
 website:
   title: "Cálculo Integral"

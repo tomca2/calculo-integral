@@ -1,0 +1,52 @@
+
+---
+title: ""
+css: estilos.css
+format:
+  html:
+    toc: false
+---
+
+::: {.plataforma}
+
+::: {.barra-lateral}
+
+::: {.marca}
+## CÁLCULO
+INTEGRAL
+:::
+
+::: {.navegacion}
+[01 · Integrales](#integrales){.activo}
+
+[02 · Aplicaciones](#aplicaciones)
+
+[03 · Técnicas de integración](#tecnicas)
+:::
+
+::: {.pie-lateral}
+PLATAFORMA ACADÉMICA
+:::
+
+:::
+
+::: {.contenido-principal}
+
+
+
+::: {.bienvenida}
+
+## Bienvenido
+
+Explora los contenidos de Cálculo Integral y avanza progresivamente en tu aprendizaje.
+:::
+
+::: {.contenido-unidad}
+## Unidades de aprendizaje
+
+Selecciona una unidad en el menú lateral para comenzar.
+:::
+
+:::
+
+:::

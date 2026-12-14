@@ -2,6 +2,7 @@
 ---
 title: ""
 css: estilos.css
+
 ---
 
 ::: {.acceso}
@@ -10,8 +11,10 @@ css: estilos.css
 
 <p class="subtitulo">Plataforma académica</p>
 
-<div class="formulario"><label for="usuario">Usuario</label><input type="text" id="usuario" placeholder="Ingresa tu usuario"><label for="contrasena">Contraseña</label><input type="password" id="contrasena" placeholder="Ingresa tu contraseña"><button type="button">Iniciar sesión</button></div>
+<div class="formulario"><label for="usuario">Usuario</label><input type="text" id="usuario" placeholder="Ingresa tu usuario"><label for="contrasena">Contraseña</label><input type="password" id="contrasena" placeholder="Ingresa tu contraseña"><button type="button" id="btnAcceso">Iniciar sesión</button></div>
 
 <p class="nota">Acceso exclusivo para estudiantes</p>
 
 :::
+
+<script type="module" src="acceso.js"></script>
