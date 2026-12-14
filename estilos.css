@@ -1,0 +1,109 @@
+
+/* Configuración general */
+body {
+  background-color: #ffffff;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #172b4d;
+}
+
+/* Eliminar elementos propios del tema Quarto */
+#quarto-header,
+#quarto-footer,
+#quarto-content > header {
+  display: none;
+}
+
+main.content {
+  max-width: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Contenedor de acceso */
+.acceso {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+/* Título */
+.acceso h1 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #172b4d;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+/* Subtítulo */
+.subtitulo {
+  color: #64748b;
+  font-size: 1rem;
+  margin-bottom: 45px;
+}
+
+/* Formulario */
+.formulario {
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+}
+
+.formulario label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.formulario input {
+  padding: 13px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 22px;
+  outline: none;
+}
+
+.formulario input:focus {
+  border-color: #172b4d;
+  box-shadow: 0 0 0 2px rgba(23, 43, 77, 0.1);
+}
+
+/* Botón */
+.formulario button {
+  padding: 12px 24px;
+  width: fit-content;
+  align-self: center;
+  background-color: #172b4d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.formulario button:hover {
+  background-color: #263f65;
+}
+
+/* Nota inferior */
+.nota {
+  margin-top: 28px;
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+/* Ajustes para móviles */
+@media (max-width: 480px) {
+  .acceso h1 {
+    font-size: 1.8rem;
+  }
+}
