@@ -1,12 +1,5 @@
 [
   {
-    "objectID": "calculo-integral.html",
-    "href": "calculo-integral.html",
-    "title": "CÁLCULO INTEGRAL",
-    "section": "",
-    "text": "CÁLCULO INTEGRAL\n\nPlataforma académica\n\n\nUsuarioContraseñaIniciar sesión\n\n\nAcceso exclusivo para estudiantes"
-  },
-  {
     "objectID": "inicio.html",
     "href": "inicio.html",
     "title": "Cálculo Integral",
@@ -21,6 +14,13 @@
     "text": "INTEGRAL"
   },
   {
+    "objectID": "inicio.html#bienvenido",
+    "href": "inicio.html#bienvenido",
+    "title": "Cálculo Integral",
+    "section": "",
+    "text": "Explora los contenidos de Cálculo Integral y avanza progresivamente en tu aprendizaje."
+  },
+  {
     "objectID": "inicio.html#unidades-de-aprendizaje",
     "href": "inicio.html#unidades-de-aprendizaje",
     "title": "Cálculo Integral",
@@ -28,10 +28,10 @@
     "text": "Selecciona una unidad en el menú lateral para comenzar."
   },
   {
-    "objectID": "inicio.html#bienvenido",
-    "href": "inicio.html#bienvenido",
-    "title": "Cálculo Integral",
+    "objectID": "calculo-integral.html",
+    "href": "calculo-integral.html",
+    "title": "CÁLCULO INTEGRAL",
     "section": "",
-    "text": "Explora los contenidos de Cálculo Integral y avanza progresivamente en tu aprendizaje."
+    "text": "CÁLCULO INTEGRAL\n\nPlataforma académica\n\n\nUsuarioContraseñaIniciar sesión\n\n\nAcceso exclusivo para estudiantes"
   }
 ]

@@ -1,14 +1,19 @@
 project:
   type: website
-  resources: 
+  output-dir: docs
+  resources:
     - supabase.js
     - acceso.js
 
 website:
   title: "Cálculo Integral"
+  site-url: "https://tomca2.github.io/calculo-integral/"
 
 format:
   html:
     theme: cosmo
     lang: es
     toc: false
+
+execute:
+  freeze: auto
