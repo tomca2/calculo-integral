@@ -27,7 +27,7 @@ botonAcceso.addEventListener("click", async () => {
   return;
 }
 
-    alert("¡Acceso correcto! Bienvenido a Cálculo Integral.");
+    window.location.href = "inicio.html";
 
   } catch (error) {
     alert("No fue posible conectar con el servidor.");
