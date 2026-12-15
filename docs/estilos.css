@@ -116,163 +116,9 @@ main.content {
 
 
 
-
 /* =================================
    PÁGINA PRINCIPAL
 ================================= */
-
-.plataforma {
-  display: flex;
-  min-height: 100vh;
-  background-color: #ffffff;
-}
-
-/* Barra lateral */
-
-.barra-lateral {
-  width: 250px;
-  min-width: 250px;
-  background-color: #FFFFFF;
-  color: #000000;
-  padding: 35px 25px;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
-}
-
-.marca h2 {
-  font-size: 1.5rem;
-  font-weight: 700;
-  letter-spacing: 2px;
-  margin: 0;
-}
-
-.marca p {
-  font-size: 0.85rem;
-  letter-spacing: 4px;
-  color: #2b4265;
-  margin-top: 4px;
-}
-
-.navegacion {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-top: 65px;
-}
-
-.navegacion a {
-  color: #53585e;
-  text-decoration: none;
-  padding: 13px 12px;
-  border-radius: 5px;
-  font-size: 0.9rem;
-  transition: background-color 0.2s;
-}
-
-.navegacion a:hover,
-.navegacion a.activo {
-  background-color: transparent;
-  color: #2b4265;
-  border: 2px solid #2b4265;
-}
-
-.pie-lateral {
-  margin-top: auto;
-  padding-top: 35px;
-  font-size: 0.65rem;
-  letter-spacing: 1px;
-  color: #2b4265;
-}
-
-/* Contenido principal */
-
-.contenido-principal {
-  flex: 1;
-  padding: 35px 55px;
-  box-sizing: border-box;
-}
-
-.encabezado {
-  padding-bottom: 20px;
-  border-bottom: 1px solid #e2e8f0;
-  color: #64748b;
-  font-size: 0.75rem;
-  letter-spacing: 1.5px;
-}
-
-.bienvenida {
-  max-width: 650px;
-  margin-top: 75px;
-}
-
-.etiqueta {
-  color: #64748b;
-  font-size: 0.75rem;
-  letter-spacing: 2px;
-}
-
-.bienvenida h1 {
-  color: #172b4d;
-  font-size: 2.6rem;
-  margin: 12px 0;
-}
-
-.bienvenida > p:last-child {
-  color: #64748b;
-  font-size: 1rem;
-  line-height: 1.7;
-}
-
-.contenido-unidad {
-  margin-top: 75px;
-}
-
-.contenido-unidad h2 {
-  color: #172b4d;
-  font-size: 1.2rem;
-}
-
-.contenido-unidad p {
-  color: #64748b;
-  font-size: 0.9rem;
-}
-
-/* Adaptación a móviles */
-
-@media (max-width: 700px) {
-  .plataforma {
-    flex-direction: column;
-  }
-
-  .barra-lateral {
-    width: 100%;
-    min-width: 0;
-    padding: 20px;
-  }
-
-  .navegacion {
-    margin-top: 20px;
-  }
-
-  .pie-lateral {
-    display: none;
-  }
-
-  .contenido-principal {
-    padding: 25px 22px;
-  }
-
-  .bienvenida {
-    margin-top: 45px;
-  }
-
-  .bienvenida h1 {
-    font-size: 2rem;
-  }
-}
-
-/* Ajustes de la barra lateral */
 
 #quarto-content {
   padding-left: 0 !important;
@@ -280,18 +126,169 @@ main.content {
 }
 
 main.content {
+  max-width: none;
   margin: 0 !important;
   padding: 0 !important;
 }
 
 .plataforma {
-  margin: 0 !important;
   width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  box-sizing: border-box;
 }
 
-.barra-lateral {
-  width: 290px;
-  min-width: 290px;
+/* =================================
+   CABECERA MINIMALISTA
+================================= */
+
+.encabezado-plataforma {
+  width: 100%;
+  padding: 10px 20px 0;
+  margin: 0;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+.marca {
+  color: #4A4A4A;
+  text-align: center;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding: 0;
+  line-height: .3;
+}
+
+.separador {
+  width: 100%;
+  height: 1px;
+  background-color: #4A4A4A;
+}
+
+.navegacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  padding: 0;
+  margin: 0;
+  line-height: 1.5;
+  background-color: #ffffff;
+}
+
+.navegacion a {
+  color: #53585e;
+  text-decoration: none;
+  font-size: 0.8rem;
+  padding: 2px 0;
+  margin: 0;
+  line-height: 1.1;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.navegacion a:hover,
+.navegacion a.activo {
+  color: #4A4A4A;
+  border-bottom-color: #C2410C;
+}
+
+/* Área principal */
+
+.contenido-principal {
+  padding: 35px 45px;
+  box-sizing: border-box;
+}
+
+/* Secciones de contenido */
+
+.vista-contenido {
+  display: none;
+  max-width: 1000px;
+  margin: 35px auto;
+}
+
+.vista-contenido#bienvenida {
+  display: block;
+}
+
+.vista-contenido h2 {
+  color: #4A4A4A;
+  font-size: 1.35rem;
+  margin-bottom: 15px;
+}
+
+.vista-contenido p {
+  color: #64748b;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Adaptación a dispositivos móviles */
+
+@media (max-width: 700px) {
+
+  .navegacion {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+  }
+
+  .navegacion a {
+    font-size: 0.78rem;
+    padding: 7px;
+  }
+
+  .contenido-principal {
+    padding: 20px;
+  }
+
+  .vista-contenido {
+    margin-top: 25px;
+  }
+
+  .vista-contenido h2 {
+    font-size: 1.6rem;
+  }
 }
 
 
+/* =================================
+   CONTENIDO DE BIENVENIDA
+================================= */
+
+#bienvenida h3 {
+  font-size: .88rem;
+  font-weight: 600;
+  color: #4A4A4A;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+/* =================================
+   TIPOGRAFÍA DE BIENVENIDA
+================================= */
+
+#bienvenida {
+  font-size: 0.75rem;
+}
+
+#bienvenida h2 {
+  font-size: 1.05rem;
+}
+
+#bienvenida h3 {
+  font-size: 0.75rem;
+}
+
+#bienvenida p {
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+#bienvenida .unidad {
+  font-size: 0.75rem;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}

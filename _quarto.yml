@@ -4,6 +4,7 @@ project:
   resources:
     - supabase.js
     - acceso.js
+    - navegacion.js
 
 website:
   title: "Cálculo Integral"

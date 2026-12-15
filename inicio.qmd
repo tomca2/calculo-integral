@@ -6,45 +6,93 @@ format:
   html:
     toc: false
 ---
+```{=html}
+<script src="navegacion.js"></script>
+```
 
 ::: {.plataforma}
 
-::: {.barra-lateral}
+::: {.encabezado-plataforma}
 
 ::: {.marca}
-## CÁLCULO
-INTEGRAL
+CÁLCULO INTEGRAL
 :::
 
-::: {.navegacion}
-[01 · Integrales](#integrales){.activo}
-
-[02 · Aplicaciones](#aplicaciones)
-
-[03 · Técnicas de integración](#tecnicas)
+::: {.separador}
 :::
 
-::: {.pie-lateral}
-PLATAFORMA ACADÉMICA
+::: {.navegacion #menu-principal}
+[0 · Bienvenida](#bienvenida){.activo}
+
+[1 · Integrales](#integrales)
+
+[2 · Aplicaciones](#aplicaciones)
+
+[3 · Técnicas](#tecnicas)
 :::
 
 :::
 
 ::: {.contenido-principal}
 
+::: {.vista-contenido #bienvenida}
 
+## Bienvenido a la asignatura
 
-::: {.bienvenida}
+Esta plataforma organiza los contenidos de Cálculo Integral en tres unidades de aprendizaje. A lo largo del curso estudiarás sus fundamentos, métodos y aplicaciones mediante explicaciones, ejemplos resueltos y actividades.
 
-## Bienvenido
+---
 
-Explora los contenidos de Cálculo Integral y avanza progresivamente en tu aprendizaje.
+### Unidades de aprendizaje
+
+::: {.unidad}
+
+**01 · Integrales**
+
+Conceptos fundamentales, integral definida e indefinida y teorema fundamental del cálculo.
+
 :::
 
-::: {.contenido-unidad}
-## Unidades de aprendizaje
+::: {.unidad}
 
-Selecciona una unidad en el menú lateral para comenzar.
+**02 · Aplicaciones**
+
+Áreas, volúmenes, longitud de arco y otras aplicaciones de la integral.
+
+:::
+
+::: {.unidad}
+
+**03 · Técnicas de integración**
+
+Métodos y estrategias para resolver integrales: integración por partes, sustitución trigonométrica y fracciones parciales.
+
+:::
+
+:::
+
+::: {.vista-contenido #integrales}
+
+## 01 · Integrales
+
+Contenido de la primera unidad.
+
+:::
+
+::: {.vista-contenido #aplicaciones}
+
+## 02 · Aplicaciones
+
+Contenido de la segunda unidad.
+
+:::
+
+::: {.vista-contenido #tecnicas}
+
+## 03 · Técnicas de integración
+
+Contenido de la tercera unidad.
+
 :::
 
 :::

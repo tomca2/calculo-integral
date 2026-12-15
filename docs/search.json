@@ -4,28 +4,35 @@
     "href": "inicio.html",
     "title": "Cálculo Integral",
     "section": "",
-    "text": "INTEGRAL\n\n\n01 · Integrales\n02 · Aplicaciones\n03 · Técnicas de integración\n\n\nPLATAFORMA ACADÉMICA\n\n\n\n\n\nExplora los contenidos de Cálculo Integral y avanza progresivamente en tu aprendizaje.\n\n\n\nSelecciona una unidad en el menú lateral para comenzar."
-  },
-  {
-    "objectID": "inicio.html#cálculo",
-    "href": "inicio.html#cálculo",
-    "title": "Cálculo Integral",
-    "section": "",
-    "text": "INTEGRAL"
+    "text": "CÁLCULO INTEGRAL\n\n\n\n\n\n0 · Bienvenida\n1 · Integrales\n2 · Aplicaciones\n3 · Técnicas\n\n\n\n\n\n\nEsta plataforma organiza los contenidos de Cálculo Integral en tres unidades de aprendizaje. A lo largo del curso estudiarás sus fundamentos, métodos y aplicaciones mediante explicaciones, ejemplos resueltos y actividades.\n\n\n\n\n01 · Integrales\nConceptos fundamentales, integral definida e indefinida y teorema fundamental del cálculo.\n\n\n02 · Aplicaciones\nÁreas, volúmenes, longitud de arco y otras aplicaciones de la integral.\n\n\n03 · Técnicas de integración\nMétodos y estrategias para resolver integrales: integración por partes, sustitución trigonométrica y fracciones parciales.\n\n\n\n\n\n\nContenido de la primera unidad.\n\n\n\nContenido de la segunda unidad.\n\n\n\n\nContenido de la tercera unidad."
   },
   {
     "objectID": "inicio.html#bienvenido",
     "href": "inicio.html#bienvenido",
     "title": "Cálculo Integral",
     "section": "",
-    "text": "Explora los contenidos de Cálculo Integral y avanza progresivamente en tu aprendizaje."
+    "text": "Explora los contenidos de Cálculo Integral y avanza progresivamente en tu aprendizaje.\n\n\nSelecciona una unidad en la barra de navegación superior para comenzar."
   },
   {
-    "objectID": "inicio.html#unidades-de-aprendizaje",
-    "href": "inicio.html#unidades-de-aprendizaje",
+    "objectID": "inicio.html#integrales",
+    "href": "inicio.html#integrales",
     "title": "Cálculo Integral",
     "section": "",
-    "text": "Selecciona una unidad en el menú lateral para comenzar."
+    "text": "Contenido de la primera unidad."
+  },
+  {
+    "objectID": "inicio.html#aplicaciones",
+    "href": "inicio.html#aplicaciones",
+    "title": "Cálculo Integral",
+    "section": "",
+    "text": "Contenido de la segunda unidad."
+  },
+  {
+    "objectID": "inicio.html#técnicas-de-integración",
+    "href": "inicio.html#técnicas-de-integración",
+    "title": "Cálculo Integral",
+    "section": "",
+    "text": "Contenido de la tercera unidad."
   },
   {
     "objectID": "calculo-integral.html",
@@ -33,5 +40,12 @@
     "title": "CÁLCULO INTEGRAL",
     "section": "",
     "text": "CÁLCULO INTEGRAL\n\nPlataforma académica\n\n\nUsuarioContraseñaIniciar sesión\n\n\nAcceso exclusivo para estudiantes"
+  },
+  {
+    "objectID": "inicio.html#bienvenido-a-la-asignatura",
+    "href": "inicio.html#bienvenido-a-la-asignatura",
+    "title": "Cálculo Integral",
+    "section": "",
+    "text": "Esta plataforma organiza los contenidos de Cálculo Integral en tres unidades de aprendizaje. A lo largo del curso estudiarás sus fundamentos, métodos y aplicaciones mediante explicaciones, ejemplos resueltos y actividades.\n\n\n\n\n01 · Integrales\nConceptos fundamentales, integral definida e indefinida y teorema fundamental del cálculo.\n\n\n02 · Aplicaciones\nÁreas, volúmenes, longitud de arco y otras aplicaciones de la integral.\n\n\n03 · Técnicas de integración\nMétodos y estrategias para resolver integrales: integración por partes, sustitución trigonométrica y fracciones parciales."
   }
 ]
