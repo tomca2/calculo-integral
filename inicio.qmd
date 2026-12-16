@@ -1,4 +1,3 @@
-
 ---
 title: ""
 css: estilos.css
@@ -6,22 +5,21 @@ format:
   html:
     toc: false
 ---
+
 ```{=html}
 <script src="navegacion.js"></script>
 ```
 
-::: {.plataforma}
-
-::: {.encabezado-plataforma}
-
-::: {.marca}
+:::::::::::::::::::::::::::::::::::: plataforma
+:::::: encabezado-plataforma
+::: marca
 CÁLCULO INTEGRAL
 :::
 
-::: {.separador}
+::: separador
 :::
 
-::: {.navegacion #menu-principal}
+::: {#menu-principal .navegacion}
 [0 · Bienvenida](#bienvenida){.activo}
 
 [1 · Integrales](#integrales)
@@ -30,71 +28,391 @@ CÁLCULO INTEGRAL
 
 [3 · Técnicas](#tecnicas)
 :::
+::::::
 
-:::
-
-::: {.contenido-principal}
-
-::: {.vista-contenido #bienvenida}
-
+::::::::::::::::::::::::::::::: contenido-principal
+:::::: {#bienvenida .vista-contenido}
 ## Bienvenido a la asignatura
 
 Esta plataforma organiza los contenidos de Cálculo Integral en tres unidades de aprendizaje. A lo largo del curso estudiarás sus fundamentos, métodos y aplicaciones mediante explicaciones, ejemplos resueltos y actividades.
 
----
+------------------------------------------------------------------------
 
 ### Unidades de aprendizaje
 
-::: {.unidad}
-
+::: unidad
 **01 · Integrales**
 
 Conceptos fundamentales, integral definida e indefinida y teorema fundamental del cálculo.
-
 :::
 
-::: {.unidad}
-
+::: unidad
 **02 · Aplicaciones**
 
 Áreas, volúmenes, longitud de arco y otras aplicaciones de la integral.
-
 :::
 
-::: {.unidad}
-
+::: unidad
 **03 · Técnicas de integración**
 
 Métodos y estrategias para resolver integrales: integración por partes, sustitución trigonométrica y fracciones parciales.
+:::
+::::::
 
+
+:::::::::::::::::::::::: {#integrales .vista-contenido}
+## 01 · Integrales {#integrales}
+
+El cálculo integral permite estudiar la acumulación de cantidades, determinar áreas y resolver problemas relacionados con el cambio y la variación.
+
+### Contenidos de la unidad
+
+::::: tema-integral
+::: numero-tema
+01
 :::
 
+::: contenido-tema
+**Antiderivadas**
+
+Concepto de antiderivada, familia de funciones y constante de integración.
+:::
+:::::
+
+::::: tema-integral
+::: numero-tema
+02
 :::
 
-::: {.vista-contenido #integrales}
+::: contenido-tema
+**Áreas y sumas de Riemann**
 
-## 01 · Integrales
-
-Contenido de la primera unidad.
-
+Aproximación de áreas mediante sumas y construcción de la integral.
 :::
+:::::
+
+::::: tema-integral
+::: numero-tema
+03
+:::
+
+::: contenido-tema
+**La integral definida**
+
+Definición, propiedades e interpretación geométrica.
+:::
+:::::
+
+::::: tema-integral
+::: numero-tema
+04
+:::
+
+::: contenido-tema
+**Teorema fundamental del cálculo**
+
+Relación entre derivación e integración.
+:::
+:::::
+
+::::: tema-integral
+::: numero-tema
+05
+:::
+
+::: contenido-tema
+**Integrales indefinidas y método de sustitución**
+
+Propiedades de integración y cambio de variable.
+:::
+:::::
+
+::::: tema-integral
+::: numero-tema
+06
+:::
+
+::: contenido-tema
+**Integrales definidas, método de sustitución**
+
+Aplicación del cambio de variable en integrales definidas.
+:::
+:::::
+
+::::: tema-integral
+::: numero-tema
+07
+:::
+
+::: contenido-tema
+**Integrales de funciones trascendentes**
+
+Integrales logarítmicas, exponenciales, trigonométricas, trigonométricas inversas e hiperbólicas.
+:::
+:::::
+::::::::::::::::::::::::
+
+
+
+
+
+
+
+
+
+
 
 ::: {.vista-contenido #aplicaciones}
 
 ## 02 · Aplicaciones
 
-Contenido de la segunda unidad.
+La integral permite resolver problemas relacionados con áreas, volúmenes, longitudes y otras magnitudes presentes en distintas situaciones matemáticas y físicas.
+
+### Contenidos de la unidad
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+01
+:::
+
+::: {.contenido-tema}
+
+**Área entre curvas**
+
+Cálculo de regiones planas delimitadas por dos o más curvas.
 
 :::
+
+:::
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+02
+:::
+
+::: {.contenido-tema}
+
+**Volumen por secciones transversales**
+
+Cálculo de volúmenes mediante áreas de secciones transversales perpendiculares a un eje.
+
+:::
+
+:::
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+03
+:::
+
+::: {.contenido-tema}
+
+**Volumen por capas cilíndricas**
+
+Determinación de volúmenes de sólidos de revolución mediante el método de capas cilíndricas.
+
+:::
+
+:::
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+04
+:::
+
+::: {.contenido-tema}
+
+**Longitud de arco**
+
+Cálculo de la longitud de una curva mediante integración.
+
+:::
+
+:::
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+05
+:::
+
+::: {.contenido-tema}
+
+**Áreas de superficies de revolución**
+
+Cálculo del área de superficies generadas al girar una curva alrededor de un eje.
+
+:::
+
+:::
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+06
+:::
+
+::: {.contenido-tema}
+
+**Trabajo y fuerza de fluidos**
+
+Aplicaciones de la integral al cálculo del trabajo y de las fuerzas ejercidas por fluidos.
+
+:::
+
+:::
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+07
+:::
+
+::: {.contenido-tema}
+
+**Momentos y centros de masa**
+
+Cálculo de momentos, centroides y centros de masa de regiones y cuerpos.
+
+:::
+
+:::
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+08
+:::
+
+::: {.contenido-tema}
+
+**Otras aplicaciones**
+
+Resolución de problemas diversos mediante el uso de la integral definida.
+
+:::
+
+:::
+
+:::
+
+
+
+
+
+
+
+
 
 ::: {.vista-contenido #tecnicas}
 
 ## 03 · Técnicas de integración
 
-Contenido de la tercera unidad.
+Las técnicas de integración proporcionan métodos y estrategias para resolver integrales que requieren procedimientos específicos de transformación y cálculo.
+
+### Contenidos de la unidad
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+01
+:::
+
+::: {.contenido-tema}
+
+**Integración por partes**
+
+Método de integración basado en la relación entre la derivada de un producto de funciones.
+
+:::
+
+:::
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+02
+:::
+
+::: {.contenido-tema}
+
+**Integrales trigonométricas**
+
+Resolución de integrales que contienen potencias y productos de funciones trigonométricas.
+
+:::
+
+:::
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+03
+:::
+
+::: {.contenido-tema}
+
+**Integrales por sustitución trigonométrica**
+
+Uso de sustituciones trigonométricas para simplificar integrales que contienen expresiones radicales.
+
+:::
+
+:::
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+04
+:::
+
+::: {.contenido-tema}
+
+**Integrales de funciones racionales por fracciones parciales**
+
+Descomposición de funciones racionales en fracciones más simples para facilitar su integración.
+
+:::
+
+:::
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+05
+:::
+
+::: {.contenido-tema}
+
+**Integración numérica**
+
+Métodos de aproximación para calcular integrales definidas cuando no es posible o conveniente obtener una solución analítica.
+
+:::
+
+:::
+
+::: {.tema-integral}
+
+::: {.numero-tema}
+06
+:::
+
+::: {.contenido-tema}
+
+**Integrales impropias**
+
+Estudio y cálculo de integrales con intervalos infinitos o integrandos que presentan discontinuidades.
 
 :::
 
 :::
 
 :::
+
+:::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::
