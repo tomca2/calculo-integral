@@ -1,0 +1,8 @@
+---
+title: "01 · Antiderivadas"
+format:
+  html:
+    toc: false
+---
+
+[← Volver a contenidos](../../inicio.html#integrales)

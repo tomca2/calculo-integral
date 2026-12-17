@@ -75,7 +75,7 @@ El cálculo integral permite estudiar la acumulación de cantidades, determinar 
 :::
 
 ::: contenido-tema
-**Antiderivadas**
+[**Antiderivadas**](contenidos/unidad-01-integrales/antiderivadas.qmd)
 
 Concepto de antiderivada, familia de funciones y constante de integración.
 :::

@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const enlaces = document.querySelectorAll("#menu-principal a");
   const secciones = document.querySelectorAll(".vista-contenido");
-
+  
   enlaces.forEach(function (enlace) {
 
     enlace.addEventListener("click", function (evento) {
