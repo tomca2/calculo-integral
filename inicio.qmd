@@ -61,7 +61,7 @@ Métodos y estrategias para resolver integrales: integración por partes, sustit
 
 
 :::::::::::::::::::::::: {#integrales .vista-contenido}
-## 01 · Integrales {#integrales}
+## 01 · Integrales
 
 El cálculo integral permite estudiar la acumulación de cantidades, determinar áreas y resolver problemas relacionados con el cambio y la variación.
 
@@ -151,12 +151,6 @@ Integrales logarítmicas, exponenciales, trigonométricas, trigonométricas inve
 :::
 :::::
 ::::::::::::::::::::::::
-
-
-
-
-
-
 
 
 
