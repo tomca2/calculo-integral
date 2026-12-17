@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
     enlace.addEventListener("click", function (evento) {
       evento.preventDefault();
 
-      const destino = enlace.getAttribute("href").substring(1);
+      const destino = new URL(enlace.href).hash.substring(1);
 
       secciones.forEach(function (seccion) {
         seccion.style.display = "none";
